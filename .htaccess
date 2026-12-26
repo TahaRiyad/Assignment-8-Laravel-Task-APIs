@@ -8,6 +8,6 @@ Options -Indexes
     RewriteRule ^(app|bootstrap|config|database|resources|routes|storage|tests|vendor)(/.*)?$ - [F,L]
 
     # Send the project root and API paths to Laravel's public entry point.
-    RewriteRule ^$ public/ [L]
+    RewriteRule ^$ /library-management-api/public/ [R=302,L]
     RewriteRule ^api(/.*)?$ public/api$1 [L]
 </IfModule>

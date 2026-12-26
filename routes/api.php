@@ -5,6 +5,8 @@ use App\Http\Controllers\Api\BookController;
 use App\Http\Controllers\Api\CategoryController;
 use Illuminate\Support\Facades\Route;
 
+Route::get('/', function () { return response()->json(['success' => true, 'message' => 'Library Management API is running.', 'data' => ['register' => 'POST /api/register', 'login' => 'POST /api/login']]); });
+
 Route::post('/register', [AuthController::class, 'register']);
 Route::post('/login', [AuthController::class, 'login']);
 
